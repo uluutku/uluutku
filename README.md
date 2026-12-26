@@ -36,10 +36,9 @@ the interfaces that ship alongside the models.
 
 ## Side projects
 
-RabbitWiz ([rabbitwiz.com](https://rabbitwiz.com)) is a small family of web and mobile apps I build
-under one brand. One of them, [PawPicker](https://play.google.com/store/apps/details?id=com.pawpicker),
-is live on Google Play.
+I also build small web and mobile apps. One of them,
+[PawPicker](https://play.google.com/store/apps/details?id=com.pawpicker), is live on Google Play.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/utkuulu/), [Email](mailto:utkuulu01@gmail.com)
+[utkuulu.com](https://utkuulu.com), [LinkedIn](https://www.linkedin.com/in/utkuulu/), [Email](mailto:utkuulu01@gmail.com)
