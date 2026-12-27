@@ -25,12 +25,11 @@ a site's existing cameras for safety risks and operational events. Detection run
 an AI agent checks frames against the customer's rules, and incidents reach operators on the web and
 on their phones. An assistant answers questions about the site in natural language.
 
-[World Cup Forecaster](https://github.com/uluutku/world-cup-forecaster) is a probabilistic football
-forecasting system built to avoid hindsight: every feature is computed in date order, so each
-prediction uses only what was known before that match. It blends three calibrated models (logistic
-regression, gradient boosting, and a Dixon-Coles goals model), backtests across five World Cups, and
-froze its 2026 predictions before kickoff. Served through a Streamlit dashboard and a FastAPI API.
-Built with Python, scikit-learn, FastAPI, and Streamlit.
+[Burrow](https://github.com/uluutku/burrow) turns cloud storage you do not have to trust into cold
+storage for a long-term archive. Files are encrypted twice on your own computer, so the cloud only
+ever holds unreadable pieces. Every upload is verified by hash without downloading it again, and
+videos can be streamed straight from the encrypted archive. Built with Python on top of restic and
+rclone, and tested against lost, damaged and interrupted uploads.
 
 Most of my computer vision and LLM work is built at BosphorusISS, so those repositories are private.
 
