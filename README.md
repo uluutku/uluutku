@@ -25,11 +25,18 @@ a site's existing cameras for safety risks and operational events. Detection run
 an AI agent checks frames against the customer's rules, and incidents reach operators on the web and
 on their phones. An assistant answers questions about the site in natural language.
 
+[Kilden](https://github.com/uluutku/kilden) is a game asset studio that runs on your own graphics card.
+Describe what you need or drop in a picture, and get a game-ready 3D model, a rigged character, an icon
+or a texture. It compares each finished model with its design and repairs the broken ones. Unity and
+AI agents can use it directly. Built with TypeScript on top of ComfyUI and Blender.
+[See it turn a sentence into a walking fox](https://utkuulu.com/kilden/).
+
 [Burrow](https://github.com/uluutku/burrow) turns cloud storage you do not have to trust into cold
 storage for a long-term archive. Files are encrypted twice on your own computer, so the cloud only
 ever holds unreadable pieces. Every upload is verified by hash without downloading it again, and
 videos can be streamed straight from the encrypted archive. Built with Python on top of restic and
 rclone, and tested against lost, damaged and interrupted uploads.
+[See what the cloud gets](https://utkuulu.com/burrow/).
 
 Most of my computer vision and LLM work is built at BosphorusISS, so those repositories are private.
 
