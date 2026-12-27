@@ -9,8 +9,8 @@ concrete problem, then own everything around them: serving, retraining, the API,
 
 ## Focus
 
-- Computer vision: custom YOLO pipelines for real-time quality inspection and threat detection,
-  with retraining loops that keep them current, plus OCR and face detection.
+- Vision AI: real-time detection on live cameras, paired with vision-language models that read the
+  scene and judge it against rules written in plain language. Runs on site, on edge GPUs.
 - LLMs and RAG: fully local retrieval-augmented systems running on GPU over custom datasets, with no
   dependence on external APIs, including Model Context Protocol (MCP) integrations.
 - Forecasting and tabular ML: LSTM predictive-maintenance models on real factory data,
@@ -19,6 +19,11 @@ concrete problem, then own everything around them: serving, retraining, the API,
 - Production: FastAPI, Streamlit and Next.js services, packaging, model versioning, and CI.
 
 ## Selected work
+
+[Aegix](https://aegix.vision) is the AI video analytics platform I work on at BosphorusISS. It watches
+a site's existing cameras for safety risks and operational events. Detection runs next to the cameras,
+an AI agent checks frames against the customer's rules, and incidents reach operators on the web and
+on their phones. An assistant answers questions about the site in natural language.
 
 [World Cup Forecaster](https://github.com/uluutku/world-cup-forecaster) is a probabilistic football
 forecasting system built to avoid hindsight: every feature is computed in date order, so each
@@ -31,8 +36,8 @@ Most of my computer vision and LLM work is built at BosphorusISS, so those repos
 
 ## Stack
 
-Python, PyTorch, scikit-learn, XGBoost, YOLO, OpenCV, FastAPI, Streamlit, with React and Next.js for
-the interfaces that ship alongside the models.
+Python, PyTorch, vision-language models, OpenCV, scikit-learn, XGBoost, FastAPI, Streamlit, with React
+and Next.js for the interfaces that ship alongside the models.
 
 ## Side projects
 
